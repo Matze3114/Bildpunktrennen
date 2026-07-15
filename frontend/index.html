@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Bildpunktrennen</title>
+<style>
+    body { background: #222; color: #eee; font-family: sans-serif; text-align: center; }
+    #palette { margin: 10px; }
+    .color {
+        width: 20px; height: 20px; display: inline-block;
+        margin: 3px; cursor: pointer; border: 1px solid #444;
+    }
+canvas { background: #fff; image-rendering: pixelated; cursor: crosshair; }
+</style>
+
+</head>
+<body>
+    <h1>Bildpunktrennen</h1>
+    <div id="palette"></div>
+    <canvas id="board" width="100" height="100"></canvas>
+
+    <script src="main.js"></script>
+</body>
+</html>
